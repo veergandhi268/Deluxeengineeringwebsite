@@ -566,6 +566,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '.modal-nav-btn',
     '.modal-close-trigger',
     '.footer-links-list a',
+    '.footer-credit-link',
     '.mobile-menu a',
     '.nav-links a',
     '.contact-row-val a',

@@ -2417,13 +2417,72 @@ a, button, .portfolio-card, .service-luxury-card, .brand-logo-pill,
   border-top: 1px solid rgba(255, 255, 255, 0.14);
   padding: 26px 0;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  text-align: center;
   flex-wrap: wrap;
   gap: 16px;
   color: #B8B8B8;
   font-size: 0.84rem;
+}
+
+.footer-credit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: #B8B8B8;
+  letter-spacing: 0.2px;
+  transition: color 0.25s ease;
+}
+
+.footer-credit-link strong {
+  color: #EAEAEA;
+  font-weight: 600;
+  transition: color 0.25s ease;
+}
+
+.footer-credit-link img {
+  height: 22px;
+  width: auto;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+@media (hover: hover) {
+  .footer-credit-link:hover {
+    color: #FFFFFF;
+  }
+  .footer-credit-link:hover strong {
+    color: #FFFFFF;
+  }
+  .footer-credit-link:hover img {
+    transform: scale(1.06);
+    border-color: rgba(255, 255, 255, 0.6);
+  }
+}
+
+.footer-credit-link.is-touched,
+.footer-credit-link:active {
+  color: #FFFFFF;
+}
+
+.footer-credit-link.is-touched strong,
+.footer-credit-link:active strong {
+  color: #FFFFFF;
+}
+
+.footer-credit-link.is-touched img,
+.footer-credit-link:active img {
+  transform: scale(1.06);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+  .footer-bottom-bar {
+    justify-content: center;
+    text-align: center;
+  }
 }
 
 /* ============================================================
