@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Portfolio — Deluxe Engineering Services Pvt. Ltd.</title>
+  <meta name="description"
+    content="Explore Deluxe Engineering Services' portfolio of turnkey plumbing, hydro-pneumatic and fire fighting projects for Hiranandani, Reliance, Nisarg, Pacifica and more across India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261130h" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+</head>
+
+<body>
+
+  <!-- ======== NAVBAR (Pure White Architectural Header) ======== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/images/logo.png" alt="Deluxe Engineering Services Pvt. Ltd." />
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="contact.html" class="nav-cta-btn">Contact Us →</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <!-- ======== PORTFOLIO HEADER STRIP (Original Layout · Charcoal + Red + Architectural Overlay) ======== -->
+  <section class="portfolio-header-strip">
+    <div class="portfolio-hero-bg">
+      <img src="assets/images/generated/contact-headquarters.jpg"
+        alt="Deluxe Engineering Commercial High-Rise Infrastructure" />
+    </div>
+    <div class="portfolio-hero-overlay"></div>
+
+    <div style="max-width:1200px;margin:0 auto;position:relative;z-index:2;">
+      <div
+        style="display:inline-flex;align-items:center;gap:10px;font-family:var(--font-heading);font-size:0.68rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--accent-red);margin-bottom:12px;">
+        <a href="index.html" style="color:#CCCCCC;">Home</a>
+        <span style="color:#888888;">/</span>
+        <span>Executive Portfolio</span>
+      </div>
+
+      <h1
+        style="font-family:var(--font-display);font-size:clamp(2.4rem,4.8vw,4.2rem);font-weight:900;line-height:1.1;color:#FFFFFF;margin-bottom:18px;text-transform:uppercase;">
+        Landmark Developments.<br>
+        <span style="color:var(--accent-red);">Engineered to Endure.</span>
+      </h1>
+
+      <p style="font-size:1.1rem;color:#E2E2E2;max-width:720px;line-height:1.85;">
+        Featuring authentic on-site project executions from our corporate archives — multi-tower residential townships,
+        high-hazard pump rooms, Olympic swimming infrastructure and critical commercial facilities.
+      </p>
+
+      <!-- Filter Buttons -->
+      <div class="portfolio-filter-row">
+        <button class="portfolio-filter-btn active" data-filter="all">All Projects</button>
+        <button class="portfolio-filter-btn" data-filter="residential">Residential High-Rise</button>
+        <button class="portfolio-filter-btn" data-filter="commercial">Commercial &amp; Data Centers</button>
+        <button class="portfolio-filter-btn" data-filter="fire">Fire Protection Systems</button>
+        <button class="portfolio-filter-btn" data-filter="general">Mechanical &amp; Plumbing</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     RED FEATURE BANNER (EQUAL WHITE & RED VISUAL BALANCE)
+     ============================================================ -->
+  <section class="red-feature-banner" style="padding:50px 5%;">
+    <div class="red-feature-grid">
+      <div class="red-feature-item" style="padding:20px;">
+        <div class="red-feature-num" style="font-size:2.4rem;" data-count="100" data-suffix="+">100+</div>
+        <div class="red-feature-title">Projects Delivered</div>
+        <div class="red-feature-sub">Across Mumbai, Thane &amp; South India</div>
+      </div>
+      <div class="red-feature-item" style="padding:20px;">
+        <div class="red-feature-num" style="font-size:2.4rem;" data-count="16" data-suffix="+">16+</div>
+        <div class="red-feature-title">Premier Developers</div>
+        <div class="red-feature-sub">Long-standing repeat partnerships</div>
+      </div>
+      <div class="red-feature-item" style="padding:20px;">
+        <div class="red-feature-num" style="font-size:2.4rem;" data-count="55" data-suffix="+">55+</div>
+        <div class="red-feature-title">Years Experience</div>
+        <div class="red-feature-sub">Unbroken engineering lineage since 1965</div>
+      </div>
+      <div class="red-feature-item" style="padding:20px;">
+        <div class="red-feature-num" style="font-size:2.4rem;" data-count="100" data-suffix="%">100%</div>
+        <div class="red-feature-title">Turnkey Precision</div>
+        <div class="red-feature-sub">Hydrostatic certified testing on all handovers</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== PORTFOLIO GALLERY GRID (PROPORTIONAL & BALANCED 3-COL) ======== -->
+  <section class="section-wrapper bg-pure" style="padding-top:60px;">
+    <div style="max-width:1200px;margin:0 auto;">
+
+      <!-- Proportional 3-Column Symmetrical Grid -->
+      <div class="portfolio-gallery-grid" style="margin-top:0;">
+
+        <!-- 1. Hiranandani Sports Club & Swimming Pool -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/hiranandani-sports-club-sunset.jpg', 'Sports Club & Swimming Pool Complex', 'Hiranandani Group', 'Hiranandani Estate, Thane', 'Turnkey Plumbing & Pool Hydraulics', 'Complete turnkey plumbing engineering, competition pool circulation manifolds, high-flow balancing tanks, sanitary fittings and hydro-pneumatic domestic water distribution network for the iconic Hiranandani Estate Sports Club.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/hiranandani-sports-club-sunset.jpg"
+              alt="Hiranandani Sports Club & Swimming Pool" />
+            <span class="portfolio-card-badge">Landmark Project</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Sports Club &amp; Swimming Pool — Hiranandani Estate</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Hiranandani Estate, Thane</span>
+              <span>🔧 Turnkey Plumbing &amp; Pool Hydraulics</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. OHP Sports Club & Swimming Pool -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/hiranandani-sports-club-night.jpg', 'Sports Club & Swimming Pool — OHP', 'Hiranandani Group', 'OHP Hiranandani, Thane', 'Pool Hydraulics & Sanitary Works', 'Precision swimming pool circulation hydraulics, balancing surge tanks, clubhouse sanitary infrastructure and multi-stage sand filtration pipework.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/hiranandani-sports-club-night.jpg" alt="Sports Club & Swimming Pool OHP" />
+            <span class="portfolio-card-badge">Residential &amp; Leisure</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Sports Club &amp; Swimming Pool — OHP</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 OHP Hiranandani, Thane</span>
+              <span>🔧 Pool Hydraulics</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Galeria Shopping Complex -->
+        <div class="portfolio-card reveal" data-category="commercial"
+          onclick="openProjectModal('assets/images/projects/galeria-shopping.jpg', 'Galeria Shopping Complex', 'Hiranandani Group', 'Powai, Mumbai', 'Commercial Plumbing & Drainage', 'Comprehensive commercial shopping mall plumbing including multi-tenant retail shop water distribution, commercial grease traps, food court drainage and public washroom fixtures.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/galeria-shopping.jpg" alt="Galeria Shopping Complex" />
+            <span class="portfolio-card-badge">Commercial</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Galeria Shopping Complex — Powai</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Commercial Plumbing &amp; Drainage</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Omega Commercial Complex -->
+        <div class="portfolio-card reveal" data-category="commercial"
+          onclick="openProjectModal('assets/images/projects/omega-commercial.jpg', 'Omega Commercial Complex', 'Hiranandani Group', 'Powai, Mumbai', 'High-Rise Office Plumbing', 'Multi-storey commercial corporate office plumbing, multi-zone hydro-pneumatic pressure zones, stormwater discharge and high-efficiency sanitary sewer infrastructure.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/omega-commercial.jpg" alt="Omega Commercial Complex" />
+            <span class="portfolio-card-badge">Commercial</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Omega Commercial Complex — Powai</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Office Plumbing &amp; Pressure Zones</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Powai Plaza -->
+        <div class="portfolio-card reveal" data-category="commercial"
+          onclick="openProjectModal('assets/images/projects/powai-plaza.jpg', 'Powai Plaza', 'Hiranandani Group', 'Powai, Mumbai', 'Commercial Plumbing & Drainage', 'Execution of main commercial risers, multi-level retail public conveniences, rooftop rainwater drainage and external municipal sewer tie-ins.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/powai-plaza.jpg" alt="Powai Plaza" />
+            <span class="portfolio-card-badge">Commercial</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Powai Plaza — Commercial Complex</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Commercial Risers &amp; Sewer Mains</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. IT Data Center — Chandivali -->
+        <div class="portfolio-card reveal" data-category="commercial"
+          onclick="openProjectModal('assets/images/projects/it-datacenter.jpg', 'IT Data Center — Chandivali', 'Hiranandani Group', 'Chandivali, Mumbai', 'Mission-Critical Plumbing & Drainage', 'Mission-critical specialized plumbing, server chilled water condensate drainage, fail-safe overflow conduits and clean-agent fire suppression compatibility for an ultra-high tier IT Data Center.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/it-datacenter.jpg" alt="IT Data Center Chandivali" />
+            <span class="portfolio-card-badge">Critical Facility</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">IT Data Center — Chandivali</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Chandivali, Mumbai</span>
+              <span>🔧 Critical Condensate Drainage</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Chesterton High-Rise -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/chesterton.jpg', 'Chesterton High-Rise Tower', 'Hiranandani Group', 'Hiranandani Estate, Thane', 'High-Rise Residential Plumbing', 'Super-luxury residential high-rise plumbing, multi-stage pressure relief stations, solar hot water integration down-takes and acoustic drainage piping.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/chesterton.jpg" alt="Chesterton Residential High-Rise" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Chesterton — Hiranandani Estate</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Thane</span>
+              <span>🔧 High-Rise Pressure Relief Stacks</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Nisarg Greens — Phase 1 -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/nisarg-greens.jpg', 'Nisarg Greens — Phase 1 Mega Township', 'Nisarg Group', 'Ambernath', 'Township Water Mains & Sewer Infrastructure', 'Massive township residential scheme including layout water distribution mains, arterial sewer collector lines, internal high-rise apartment plumbing and multi-tier podium drainage.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/nisarg-greens.jpg" alt="Nisarg Greens Phase 1" />
+            <span class="portfolio-card-badge">Township Scale</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Nisarg Greens — Phase 1 Mega Township</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Ambernath</span>
+              <span>🔧 Layout Water Mains &amp; Arterial Sewer</span>
+              <span>👤 Nisarg Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Pacifica Aurum Villas -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/pacifica-aurum.jpg', 'Pacifica Aurum Luxury Villas', 'Pacifica Group', 'Chennai', 'Township Layout & Villa Plumbing', 'Extensive master-planned villa township plumbing, individual domestic water metering networks, central sewage treatment plant connections and stormwater management across Chennai.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/pacifica-aurum.jpg" alt="Pacifica Aurum Villas" />
+            <span class="portfolio-card-badge">Villas &amp; Layout</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Pacifica Aurum Luxury Villas</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Chennai</span>
+              <span>🔧 Villa Layout Water &amp; Sewer Network</span>
+              <span>👤 Pacifica Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Fire Pump Panels & Control Annunciators -->
+        <div class="portfolio-card reveal" data-category="fire"
+          onclick="openProjectModal('assets/images/projects/fire-panel.jpg', 'Fire Fighting Pump Panels & Annunciators', 'Hiranandani Group', 'Mumbai & Thane', 'Fire Fighting Automation', 'Full execution of main electrical and diesel fire pump starter panels, automatic transfer switching, digital pressure sensing telemetry and audio-visual fire alarm annunciators.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/fire-panel.jpg" alt="Fire Pump Panels & Controls" />
+            <span class="portfolio-card-badge">Fire Protection</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Main Fire Pump Panels &amp; Annunciators</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Mumbai Sites</span>
+              <span>🔥 Fire Pump Telemetry Panels</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Municipal Fire Brigade Connection -->
+        <div class="portfolio-card reveal" data-category="fire"
+          onclick="openProjectModal('assets/images/projects/fire-brigade-connection.jpg', '4-Way Fire Brigade Inlet Breaching Connection', 'Various Clients', 'Mumbai & Thane Sites', 'Fire Safety Infrastructure', 'Heavy forged brass 4-way and 2-way municipal fire brigade breaching connections with built-in non-return flap valves and drain valves conforming to Mumbai Fire Brigade standards.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/fire-brigade-connection.jpg" alt="Fire Brigade Connection" />
+            <span class="portfolio-card-badge">Fire Safety</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Municipal Fire Brigade Inlet Connections</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Mumbai &amp; Thane</span>
+              <span>🔥 4-Way Breaching Inlets &amp; Non-Returns</span>
+              <span>👤 Municipal Compliance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. External Double Hydrant Valves -->
+        <div class="portfolio-card reveal" data-category="fire"
+          onclick="openProjectModal('assets/images/projects/double-hydrant.jpg', 'External Double Landing Hydrant Valves', 'Various Clients', 'High-Rise Sites, Mumbai', 'Fire Hydrant Network', 'External oblique double landing valves with instantaneous stainless-steel female couplings, high-torque handwheels and high-pressure wet riser terminal points.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/double-hydrant.jpg" alt="External Double Hydrant Valves" />
+            <span class="portfolio-card-badge">Fire Protection</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">External Double Hydrant Landing Valves</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 High-Rise Campuses</span>
+              <span>🔥 Wet Riser Terminal Valves</span>
+              <span>👤 Multiple Developers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13. Multi-Outlet Header Pump Room System -->
+        <div class="portfolio-card reveal" data-category="fire"
+          onclick="openProjectModal('assets/images/projects/fire-pump-multi.jpg', 'High-Capacity Pump Room Header Network', 'Hiranandani Group', 'Mumbai & Thane', 'Heavy Mechanical Piping', 'Heavy-duty multi-outlet pump room header lines, suction and delivery manifolds, gear-operated butterfly valves, dual-plate check valves and anti-vibration bellows.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/fire-pump-multi.jpg" alt="Pump Room Multi-Outlet System" />
+            <span class="portfolio-card-badge">Heavy Plant</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Multi-Outlet Header Pump Room System</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Mumbai</span>
+              <span>🔥 Suction &amp; Delivery Manifolds</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14. Primary Booster Fire Pump Assembly -->
+        <div class="portfolio-card reveal" data-category="fire"
+          onclick="openProjectModal('assets/images/projects/fire-pump-single.jpg', 'Primary High-Pressure Fire Booster Pump', 'Hiranandani Group', 'Powai, Mumbai', 'Fire Booster Stations', 'Installation and alignment of main electric motor driven split-case centrifugal fire booster pump with concrete inertia base and seismic spring isolators.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/fire-pump-single.jpg" alt="Primary Fire Booster Pump" />
+            <span class="portfolio-card-badge">Fire Pumps</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Primary Booster Fire Pump Assembly</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai</span>
+              <span>🔥 Split-Case Centrifugal Boosters</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15. Underground Static Reservoir Inlet Manifold -->
+        <div class="portfolio-card reveal" data-category="fire"
+          onclick="openProjectModal('assets/images/projects/fire-tank-inlet.jpg', 'Underground Static Reservoir Inlet Manifold', 'Various Projects', 'Mumbai', 'Fire Water Reserves', 'Precision fabricated static water reservoir filling lines, ball float equilibrium valves, vortex inhibitors and high-volume suction bellmouths.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/fire-tank-inlet.jpg" alt="Fire Tank Inlet System" />
+            <span class="portfolio-card-badge">Fire Reserves</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Static Reservoir Inlet &amp; Suction Manifold</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Mumbai</span>
+              <span>🔥 Static Reservoir Filling Lines</span>
+              <span>👤 Quality Assured</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 16. Courtyard Wet Riser Piping & Hose Box -->
+        <div class="portfolio-card reveal" data-category="fire"
+          onclick="openProjectModal('assets/images/projects/courtyard-piping.jpg', 'Courtyard Piping & Hose Box Installation', 'Various Projects', 'Mumbai & Thane', 'External Ring Mains', 'Courtyard perimeter wet riser ring mains, heavy-duty structural pipe supports and weather-sealed glass-front fire hose reel boxes.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/courtyard-piping.jpg" alt="Courtyard Piping & Hose Box" />
+            <span class="portfolio-card-badge">Fire Safety</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Courtyard Wet Riser Piping &amp; Hose Box</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Mumbai Campuses</span>
+              <span>🔥 Perimeter Wet Riser Ring Mains</span>
+              <span>👤 Commercial &amp; Residential</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 17. First-Aid Fire Hose Reel Station -->
+        <div class="portfolio-card reveal" data-category="fire"
+          onclick="openProjectModal('assets/images/projects/hose-box.jpg', 'Internal First-Aid Fire Hose Reel Station', 'Various High-Rises', 'Mumbai', 'Life Safety Systems', 'Wall-recessed first-aid swinging hose reel drum with heavy braided rubber hose, shut-off branch nozzle and internal landing valve.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/hose-box.jpg" alt="First-Aid Hose Reel Station" />
+            <span class="portfolio-card-badge">Life Safety</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">First-Aid Fire Hose Reel Station</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 High-Rise Lobbies</span>
+              <span>🔥 Swinging Hose Reel Drums</span>
+              <span>👤 Certified Execution</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 18. Hydro-Pneumatic Loop Line at Podium Ceiling -->
+        <div class="portfolio-card reveal" data-category="general"
+          onclick="openProjectModal('assets/images/projects/loop-line.jpg', 'Podium Ceiling Hydro-Pneumatic Loop Line', 'Hiranandani Group', 'Thane & Powai', 'Hydro-Pneumatic Engineering', 'Suspended multi-zone podium ceiling hydro-pneumatic header network supplying continuous balanced water pressure across high-rise residential towers.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/loop-line.jpg" alt="Hydro-Pneumatic Loop Line" />
+            <span class="portfolio-card-badge">Hydro-Pneumatic</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Hydro-Pneumatic Loop Line at Podium</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Thane &amp; Powai</span>
+              <span>💧 Constant Balanced Pressure Header</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 19. Solar Hot Water & Boiler System -->
+        <div class="portfolio-card reveal" data-category="general"
+          onclick="openProjectModal('assets/images/projects/boiler.jpg', 'Solar Hot Water Collector & Boiler System', 'Residential Towers', 'Powai & Thane', 'Renewable Hot Water', 'High-temperature solar thermal roof collectors, insulated dual-pipe circulation loops, boiler connections and thermo-mixing valve stations.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/boiler.jpg" alt="Solar Water & Boiler System" />
+            <span class="portfolio-card-badge">Solar Thermal</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Solar Hot Water Collector &amp; Boiler System</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai &amp; Thane</span>
+              <span>☀️ Solar Thermal Circulation Rings</span>
+              <span>👤 Energy Efficient</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 20. Vertical Shaft Plumbing & Sound-Dampened Downtakes -->
+        <div class="portfolio-card reveal" data-category="general"
+          onclick="openProjectModal('assets/images/projects/shaft-drainage.jpg', 'Vertical Shaft Drainage & Water Supply Downtake', 'High-Rise Towers', 'Thane', 'Shaft Hydraulics', 'Vertical plumbing service shafts featuring engineered expansion loops, soil and waste drainage downtakes, acoustic wrap and accessible inspection rodding eyes.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/shaft-drainage.jpg" alt="Shaft Drainage Downtakes" />
+            <span class="portfolio-card-badge">Shaft Hydraulics</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Vertical Shaft Drainage &amp; Downtakes</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 High-Rise Towers</span>
+              <span>💧 Expansion Loops &amp; Acoustic Soil Pipes</span>
+              <span>👤 Quality Plumbing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 21. Whitefields High-Rise Tower -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/whitefields.jpg', 'Whitefields High-Rise Residential Tower', 'Hiranandani Group', 'Meadows, Thane', 'Turnkey Plumbing', 'Complete plumbing design and installation for luxury multi-tier residential towers, terrace balancing tanks and basement drainage sump pumps.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/whitefields.jpg" alt="Whitefields Tower" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Whitefields — Meadows, Thane</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Meadows, Thane</span>
+              <span>🔧 Luxury Tower Plumbing Stacks</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 22. Canosa Meadows -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/canosa.jpg', 'Canosa Meadows Luxury Residences', 'Hiranandani Group', 'Meadows, Thane', 'Luxury Residential Plumbing', 'Turnkey plumbing execution, premium designer sanitary ware fixtures, concealed diverter valves and basement stormwater discharge.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/canosa.jpg" alt="Canosa Meadows" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Canosa — Meadows, Thane</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Meadows, Thane</span>
+              <span>🔧 Designer Sanitaryware &amp; Diverters</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 23. Lake Castle -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/lake-castle.jpg', 'Lake Castle Waterfront Landmark', 'Hiranandani Group', 'Hiranandani Gardens, Powai', 'Waterfront Tower Plumbing', 'Iconic waterfront residential landmark plumbing works, expansive roof drainage networks and dual-supply greywater reuse lines.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/lake-castle.jpg" alt="Lake Castle Powai" />
+            <span class="portfolio-card-badge">Landmark Tower</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Lake Castle — Hiranandani Gardens</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Waterfront Hydraulics &amp; Greywater Rings</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 24. Eldora High-Rise Tower -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/eldora.jpg', 'Eldora High-Rise Residential Tower', 'Hiranandani Group', 'Hiranandani Gardens, Powai', 'Turnkey Plumbing', 'High-rise luxury residential plumbing, pressure regulation stations, domestic booster stations and sewer outflow connectivity.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/eldora.jpg" alt="Eldora Powai" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Eldora — Hiranandani Gardens</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Pressure Regulation Stations</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 25. BBCL Vajra -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/bbcl-vajra.jpg', 'BBCL Vajra Premium High-Rise', 'BBCL Group', 'Chennai', 'Turnkey Plumbing', 'Modern multi-storey residential apartment plumbing execution, overhead balancing tanks and underground municipal sewer outfall.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/bbcl-vajra.jpg" alt="BBCL Vajra Chennai" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">BBCL Vajra — Chennai</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Chennai</span>
+              <span>🔧 Overhead Balancing Tanks &amp; Sewer Outfall</span>
+              <span>👤 BBCL Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 26. Atlantis B & C Twin Towers -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/atlantis-bc.jpg', 'Atlantis B & C Twin Towers', 'Hiranandani Group', 'Powai, Mumbai', 'High-Rise Twin Towers Plumbing', 'Twin ultra-tall residential towers plumbing systems with multi-stage booster pumping, vertical expansion couplings and automated sump drainage.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/atlantis-bc.jpg" alt="Atlantis B and C" />
+            <span class="portfolio-card-badge">Twin Towers</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Atlantis B &amp; C Twin Towers</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Multi-Stage High-Rise Booster Pumping</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 27. Zeus — Fortune City Panvel -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/zeus.jpg', 'Zeus — Hiranandani Fortune City', 'Hiranandani Group', 'Panvel, Navi Mumbai', 'Mega Township High-Rise', 'Mega township high-rise plumbing execution, stormwater conduits, arterial water mains and apartment internal sanitary installations.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/zeus.jpg" alt="Zeus Fortune City" />
+            <span class="portfolio-card-badge">Mega Township</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Zeus — Hiranandani Fortune City</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Panvel</span>
+              <span>🔧 Township Stormwater &amp; Arterial Mains</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 28. Regent Hill — Building E -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/regent-hill.jpg', 'Regent Hill — Building E', 'Hiranandani Group', 'Hiranandani Gardens, Powai', 'Luxury Residential Plumbing', 'Multi-unit luxury residential building E plumbing, terrace water manifolds, soil-waste vertical stacks and acoustic vibration dampening.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/regent-hill.jpg" alt="Regent Hill Building E" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Regent Hill — Building E</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Terrace Water Manifolds &amp; Soil Stacks</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 29. Selene — Fortune City Panvel -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/selene.jpg', 'Selene — Hiranandani Fortune City', 'Hiranandani Group', 'Panvel, Navi Mumbai', 'Residential Township Plumbing', 'Expansive multi-wing residential development plumbing works with underground water storage and booster system.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/selene.jpg" alt="Selene Fortune City" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Selene — Hiranandani Fortune City</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Panvel</span>
+              <span>🔧 Multi-Wing Underground Booster Pumping</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 30. Castle Rock — Building B -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/castle-rock.jpg', 'Castle Rock — Building B', 'Hiranandani Group', 'Hiranandani Gardens, Powai', 'Luxury Residential Plumbing', 'Modern luxury tower plumbing, internal sanitary installation and underground drainage connections.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/castle-rock.jpg" alt="Castle Rock Powai" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Castle Rock — Building B</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Sanitary Installation &amp; Sewer Connections</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 31. Pelican High-Rise Tower -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/pelican.jpg', 'Pelican High-Rise Tower', 'Hiranandani Group', 'Powai, Mumbai', 'High-Rise Residential Plumbing', 'Premium residential high-rise plumbing execution, rooftop solar down-takes and water balancing networks.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/pelican.jpg" alt="Pelican Tower" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Pelican High-Rise Tower</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Rooftop Solar Downtakes &amp; Balancing Rings</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 32. Artimis Tower -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/artimis.jpg?v=20261129', 'Artimis Residential Tower', 'Hiranandani Group', 'Powai, Mumbai', 'Residential Plumbing', 'Multi-storey luxury residential plumbing systems, sound-isolated drain lines and high-efficiency water meters.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/artimis.jpg?v=20261129" alt="Artimis Tower" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Artimis — Powai</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Sound-Isolated Soil &amp; Waste Stacks</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 33. Rodas Ecotel & Commercial Tower -->
+        <div class="portfolio-card reveal" data-category="commercial"
+          onclick="openProjectModal('assets/images/projects/rodas-building.jpg', 'Rodas An Ecotel Hotel & Complex', 'Rodas / Hiranandani', 'Powai, Mumbai', 'Hospitality & Commercial Plumbing', 'Hospitality-grade water circulation, continuous hot water rings, grease traps, kitchen wastewater management and hotel room sanitary ware.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/rodas-building.jpg" alt="Rodas Hotel" />
+            <span class="portfolio-card-badge">Hospitality</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Rodas An Ecotel Hotel &amp; Complex</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🏨 Continuous Hot Water Rings &amp; Kitchen Drainage</span>
+              <span>👤 Rodas Hotel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 34. Odissy-1 -->
+        <div class="portfolio-card reveal" data-category="residential"
+          onclick="openProjectModal('assets/images/projects/odissy-1.jpg', 'Odissy-1 Luxury Tower', 'Hiranandani Group', 'Powai, Mumbai', 'Residential Plumbing', 'High-rise residential tower plumbing infrastructure, terrace header lines, pressure relief manifolds and drainage stacks.')">
+          <div class="portfolio-card-media">
+            <img src="assets/images/projects/odissy-1.jpg" alt="Odissy-1 Powai" />
+            <span class="portfolio-card-badge">Residential</span>
+          </div>
+          <div class="portfolio-card-body">
+            <h3 class="portfolio-card-title">Odissy-1 — Powai</h3>
+            <div class="portfolio-meta-tags">
+              <span>📍 Powai, Mumbai</span>
+              <span>🔧 Terrace Header Lines &amp; Pressure Manifolds</span>
+              <span>👤 Hiranandani Group</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SYMMETRICAL 4x4 CLIENT LOGOS SHOWCASE (CRIMSON RED)
+     ============================================================ -->
+  <section class="section-wrapper bg-crimson-trusted" style="padding:80px 5%;">
+    <div style="max-width:1200px;margin:0 auto;text-align:center;">
+      <div class="section-eyebrow centered white">Industry Proven</div>
+      <h2 class="section-heading">Trusted by India's <span>Foremost Developers</span></h2>
+      <p class="section-subtext" style="margin:16px auto 44px;text-align:center;">
+        Our decades of turnkey execution have built enduring partnerships with India's most exacting developers,
+        institutions and industrial corporations.
+      </p>
+
+      <div class="clients-symmetrical-grid">
+        <div class="client-symmetrical-card" title="Hiranandani Group">
+          <img src="assets/images/clients-hd/hiranandani.png" alt="Hiranandani Group" />
+        </div>
+        <div class="client-symmetrical-card" title="Reliance Industries Limited">
+          <img src="assets/images/clients-hd/reliance.png" alt="Reliance Industries Limited" />
+        </div>
+        <div class="client-symmetrical-card" title="Raheja Universal">
+          <img src="assets/images/clients-hd/raheja.png" alt="Raheja Universal" />
+        </div>
+        <div class="client-symmetrical-card" title="Kalpataru">
+          <img src="assets/images/clients-hd/kalpataru.png" alt="Kalpataru" />
+        </div>
+
+        <div class="client-symmetrical-card" title="Kanakia">
+          <img src="assets/images/clients-hd/kanakia.png" alt="Kanakia" />
+        </div>
+        <div class="client-symmetrical-card" title="Nahar Group">
+          <img src="assets/images/clients-hd/nahar.png" alt="Nahar Group" />
+        </div>
+        <div class="client-symmetrical-card" title="Welcomhotel by ITC">
+          <img src="assets/images/clients-hd/welcomhotel.png" alt="Welcomhotel by ITC" />
+        </div>
+        <div class="client-symmetrical-card" title="Keystone Developers">
+          <img src="assets/images/clients-hd/keystone.png" alt="Keystone Developers" />
+        </div>
+
+        <div class="client-symmetrical-card" title="Suraj Estate Developers">
+          <img src="assets/images/clients-hd/suraj.png" alt="Suraj Estate Developers" />
+        </div>
+        <div class="client-symmetrical-card" title="Podar International School">
+          <img src="assets/images/clients-hd/podar.png" alt="Podar International School" />
+        </div>
+        <div class="client-symmetrical-card" title="Patel Engineering Ltd.">
+          <img src="assets/images/clients-hd/patel.png" alt="Patel Engineering Ltd." />
+        </div>
+        <div class="client-symmetrical-card" title="ACME Housing">
+          <img src="assets/images/clients-hd/acme.png" alt="ACME Housing" />
+        </div>
+
+        <div class="client-symmetrical-card" title="Gundecha">
+          <img src="assets/images/clients-hd/gundecha.png" alt="Gundecha" />
+        </div>
+        <div class="client-symmetrical-card" title="Rodas An Ecotel Hotel">
+          <img src="assets/images/clients-hd/rodas.png" alt="Rodas An Ecotel Hotel" />
+        </div>
+        <div class="client-symmetrical-card" title="Sejal Developer">
+          <img src="assets/images/clients-hd/sejal.png" alt="Sejal Developer" />
+        </div>
+        <div class="client-symmetrical-card" title="RBK International Academy">
+          <img src="assets/images/clients-hd/rbk.png" alt="RBK International Academy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CTA STRIP (CLEAN WHITE BELOW RED TRUSTED SECTION) ======== -->
+  <section style="background:#FFFFFF;color:var(--charcoal-dark);padding:90px 5%;position:relative;overflow:hidden;">
+    <div
+      style="max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:36px;position:relative;z-index:2;">
+      <div>
+        <div class="section-eyebrow">Partner With Us</div>
+        <h2
+          style="font-family:var(--font-display);font-size:clamp(2rem,3.8vw,3.2rem);font-weight:900;color:var(--charcoal-dark);line-height:1.15;text-transform:uppercase;">
+          Have an Upcoming Project in Mumbai or Across India?
+        </h2>
+        <p style="font-size:1.05rem;color:var(--slate-text);max-width:620px;margin-top:12px;line-height:1.8;">
+          Bring Deluxe Engineering's 55+ years of turnkey MEP and Fire Protection mastery to your next development.
+          Contact our Borivali office today.
+        </p>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="contact.html" class="btn-luxury btn-luxury-red">
+          Request Project Proposal →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     INTERACTIVE PROJECT LIGHTBOX MODAL
+     ============================================================ -->
+  <div class="project-modal-backdrop" id="projectModal" onclick="closeModalOnOverlay(event)">
+    <div class="project-modal-box">
+      <button class="modal-close-trigger" onclick="closeProjectModal()" aria-label="Close modal">✕</button>
+
+      <div class="modal-media-pane">
+        <img id="modalImg" src="" alt="Project Photo" />
+      </div>
+
+      <div class="modal-content-pane">
+        <span class="modal-badge" id="modalTag">Scope</span>
+        <h2 class="modal-title" id="modalTitle">Project Title</h2>
+
+        <div class="modal-meta-grid">
+          <div class="modal-meta-row"><strong>Client:</strong> <span id="modalClient">Client Name</span></div>
+          <div class="modal-meta-row"><strong>Location:</strong> <span id="modalLocation">Location</span></div>
+          <div class="modal-meta-row"><strong>Scope:</strong> <span id="modalScope">Turnkey Plumbing</span></div>
+        </div>
+
+        <p class="modal-desc-p" id="modalDesc">Detailed description of the project execution.</p>
+
+        <div class="modal-nav-bar" id="modalNavBar">
+          <button type="button" id="modalPrevBtn" class="modal-nav-btn modal-nav-prev"
+            onclick="navigateProjectModal(-1)">
+            ← Previous
+          </button>
+          <button type="button" id="modalNextBtn" class="modal-nav-btn modal-nav-next"
+            onclick="navigateProjectModal(1)">
+            Next Project →
+          </button>
+        </div>
+
+        <div style="margin-top:14px;">
+          <a href="contact.html" class="btn-luxury btn-luxury-red"
+            style="width:100%;justify-content:center;font-size:0.74rem;padding:14px 20px;">
+            Enquire For Similar Project →
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+  <footer class="footer-luxury">
+    <div class="footer-top-grid">
+      <div>
+        <div class="footer-brand-logo">
+          <img src="assets/images/logo.png" alt="Deluxe Engineering Services Pvt. Ltd." />
+        </div>
+        <p class="footer-brand-p">
+          Deluxe Engineering Services Pvt. Ltd. — Leaders in Turnkey Plumbing, MEP and Fire Protection Engineering
+          across Mumbai and Western India since 1965.
+        </p>
+        <div style="margin-top:20px;display:flex;gap:12px;">
+          <span class="est-pill">EST. 1965</span>
+          <span style="font-size:0.75rem;color:#C8C8C8;display:flex;align-items:center;">55+ Years of Excellence</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Deluxe Engineering Services Pvt. Ltd.</div>
+        <p style="font-size:0.86rem;color:#C8C8C8;line-height:1.7;margin-bottom:14px;">
+          8 / Jal, Indraprastha C.H.S. Ltd.,<br>
+          Satya Nagar, Sai Baba Road,<br>
+          Borivali (West), Mumbai — 400 092
+        </p>
+        <div style="font-size:0.86rem;color:#C8C8C8;display:flex;flex-direction:column;gap:6px;">
+          <div>📞 <a href="tel:02228610741" style="color:#FFFFFF;">022 2861 0741</a></div>
+          <div>📱 <a href="tel:8369250268" style="color:#FFFFFF;">83692 50268</a> / <a href="tel:9820032672"
+              style="color:#FFFFFF;">98200 32672</a></div>
+          <div>✉️ <a href="mailto:coneng_1@rediffmail.com" style="color:#FFFFFF;">coneng_1@rediffmail.com</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <div>
+        © 2026 Deluxe Engineering Services Pvt. Ltd. All Rights Reserved. Mumbai, Maharashtra.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=20261130h"></script>
+</body>
+
+</html>
