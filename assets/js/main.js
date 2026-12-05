@@ -368,6 +368,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const overlay = document.getElementById('heroIntroOverlay');
   const video = document.getElementById('heroIntroVideo');
   const playFallback = document.getElementById('heroIntroPlayFallback');
+  const soundBtn = document.getElementById('heroIntroSoundBtn');
   const progressBar = document.getElementById('heroIntroProgressBar');
 
   if (!overlay || !video) return;
@@ -509,6 +510,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
   video.addEventListener('error', dismissHeroIntro);
 
+  // Mute / Unmute toggle (starts muted for reliable mobile/desktop autoplay)
+  if (soundBtn) {
+    const syncSoundBtn = () => {
+      const isMuted = video.muted;
+      soundBtn.textContent = isMuted ? '🔇 Unmute' : '🔊 Mute';
+      soundBtn.setAttribute('aria-label', isMuted ? 'Unmute video' : 'Mute video');
+      soundBtn.setAttribute('aria-pressed', String(!isMuted));
+    };
+    soundBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      video.muted = !video.muted;
+      video.defaultMuted = video.muted;
+      syncSoundBtn();
+      if (!video.muted && video.paused) {
+        video.play().catch(() => {});
+      }
+    });
+    syncSoundBtn();
+  }
+
   // Manual play fallback only if browser battery-saver blocks autoplay
   if (playFallback) {
     playFallback.addEventListener('click', () => {
@@ -567,6 +588,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '.modal-close-trigger',
     '.footer-links-list a',
     '.footer-credit-link',
+    '.hero-intro-sound-btn',
     '.mobile-menu a',
     '.nav-links a',
     '.contact-row-val a',
