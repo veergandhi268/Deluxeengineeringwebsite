@@ -380,7 +380,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let maxDurationTimer = null;
 
   function getIntroSrc(isMobile) {
-    return isMobile ? 'assets/videos/mobile-hero-intro.mp4' : 'assets/videos/desktop-hero-intro.mp4';
+    return isMobile ? 'assets/videos/mobile-hero-intro.mp4?v=20261206c' : 'assets/videos/desktop-hero-intro.mp4?v=20261206c';
   }
 
   function revealHeroSection() {
